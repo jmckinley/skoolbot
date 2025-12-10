@@ -1,0 +1,254 @@
+[
+  {
+    "courseId": "course-math-101",
+    "id": "cw-math-1",
+    "title": "Chapter 5 Homework - Quadratic Equations",
+    "description": "Complete problems 1-25 on page 142. Show all work.",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-math-101/a/cw-math-1",
+    "creationTime": "2024-12-01T08:00:00Z",
+    "updateTime": "2024-12-01T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 7
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 50,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-math-101",
+    "id": "cw-math-2",
+    "title": "Polynomial Functions Quiz",
+    "description": "Quiz covering sections 5.1-5.3",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-math-101/a/cw-math-2",
+    "creationTime": "2024-12-05T10:00:00Z",
+    "updateTime": "2024-12-05T10:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 9
+    },
+    "dueTime": {
+      "hours": 15,
+      "minutes": 0
+    },
+    "maxPoints": 100,
+    "workType": "SHORT_ANSWER_QUESTION"
+  },
+  {
+    "courseId": "course-math-101",
+    "id": "cw-math-3",
+    "title": "Graphing Calculator Project",
+    "description": "Create 5 graphs demonstrating different polynomial functions",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-math-101/a/cw-math-3",
+    "creationTime": "2024-12-03T09:00:00Z",
+    "updateTime": "2024-12-03T09:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 10
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 75,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-english-201",
+    "id": "cw-english-1",
+    "title": "Essay: To Kill a Mockingbird Analysis",
+    "description": "Write a 3-5 page essay analyzing the themes of justice and morality. MLA format required.",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-english-201/a/cw-english-1",
+    "creationTime": "2024-11-25T08:00:00Z",
+    "updateTime": "2024-11-25T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 6
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 100,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-english-201",
+    "id": "cw-english-2",
+    "title": "Vocabulary Quiz Chapter 8",
+    "description": "20 words from our vocabulary list",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-english-201/a/cw-english-2",
+    "creationTime": "2024-12-07T08:00:00Z",
+    "updateTime": "2024-12-07T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 9
+    },
+    "dueTime": {
+      "hours": 10,
+      "minutes": 30
+    },
+    "maxPoints": 20,
+    "workType": "SHORT_ANSWER_QUESTION"
+  },
+  {
+    "courseId": "course-english-201",
+    "id": "cw-english-3",
+    "title": "Reading Log - Week 14",
+    "description": "Record pages read and brief summaries",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-english-201/a/cw-english-3",
+    "creationTime": "2024-12-02T08:00:00Z",
+    "updateTime": "2024-12-02T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 13
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 10,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-science-301",
+    "id": "cw-science-1",
+    "title": "Lab Report: Chemical Reactions",
+    "description": "Complete lab report including hypothesis, procedure, observations, and conclusion",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-science-301/a/cw-science-1",
+    "creationTime": "2024-12-01T08:00:00Z",
+    "updateTime": "2024-12-01T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 8
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 50,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-science-301",
+    "id": "cw-science-2",
+    "title": "Chapter 6 Study Guide",
+    "description": "Answer all questions on the study guide worksheet",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-science-301/a/cw-science-2",
+    "creationTime": "2024-12-08T08:00:00Z",
+    "updateTime": "2024-12-08T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 10
+    },
+    "dueTime": {
+      "hours": 8,
+      "minutes": 0
+    },
+    "maxPoints": 25,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-science-301",
+    "id": "cw-science-3",
+    "title": "Periodic Table Project",
+    "description": "Create a visual presentation about an element of your choice",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-science-301/a/cw-science-3",
+    "creationTime": "2024-11-20T08:00:00Z",
+    "updateTime": "2024-11-20T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 16
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 100,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-history-401",
+    "id": "cw-history-1",
+    "title": "World War II Timeline",
+    "description": "Create a detailed timeline of major events from 1939-1945",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-history-401/a/cw-history-1",
+    "creationTime": "2024-12-01T08:00:00Z",
+    "updateTime": "2024-12-01T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 11
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 60,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-history-401",
+    "id": "cw-history-2",
+    "title": "Chapter 12 Reading Questions",
+    "description": "Answer questions 1-15 at the end of the chapter",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-history-401/a/cw-history-2",
+    "creationTime": "2024-12-06T08:00:00Z",
+    "updateTime": "2024-12-06T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 9
+    },
+    "dueTime": {
+      "hours": 14,
+      "minutes": 0
+    },
+    "maxPoints": 30,
+    "workType": "ASSIGNMENT"
+  },
+  {
+    "courseId": "course-history-401",
+    "id": "cw-history-3",
+    "title": "Primary Source Analysis",
+    "description": "Analyze the provided historical document and write a 2-page response",
+    "state": "PUBLISHED",
+    "alternateLink": "https://classroom.google.com/c/course-history-401/a/cw-history-3",
+    "creationTime": "2024-11-28T08:00:00Z",
+    "updateTime": "2024-11-28T08:00:00Z",
+    "dueDate": {
+      "year": 2024,
+      "month": 12,
+      "day": 5
+    },
+    "dueTime": {
+      "hours": 23,
+      "minutes": 59
+    },
+    "maxPoints": 50,
+    "workType": "ASSIGNMENT"
+  }
+]
